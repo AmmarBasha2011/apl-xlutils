@@ -1,20 +1,20 @@
 {
-  "name": "xlutils",
-  "package": "xlutils",
-  "version": "1.0.0",
-  "title": "مكتبة xlutils — مكتبة xlutils للغة APL للغة APL",
-  "description": "مكتبة xlutils للغة APL. كلمات عربية للغة APL تلف حزمة xlutils.",
-  "entry": "xlutils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xlutils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xlutils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xlutils"
+ "name": "xlutils",
+ "package": "xlutils",
+ "version": "1.0.0",
+ "title": "مكتبة xlutils للغة APL",
+ "description": "مكتبة xlutils للغة APL. كلمات عربية للغة APL تلف حزمة xlutils.",
+ "entry": "xlutils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xlutils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xlutils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xlutils"
 }
