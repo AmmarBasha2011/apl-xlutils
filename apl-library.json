@@ -3,7 +3,7 @@
  "package": "xlutils",
  "version": "1.0.0",
  "title": "مكتبة xlutils للغة APL",
- "description": "مكتبة xlutils للغة APL. كلمات عربية للغة APL تلف حزمة xlutils.",
+ "description": "تعديل ملفات Excel القديمة ونسخها بأسماء عربية: التصفية والتصدير.",
  "entry": "xlutils_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
